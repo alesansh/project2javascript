@@ -1,0 +1,175 @@
+/* Q1: eliminar márgenes de todos los elementos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Q2: asegurar compatibilidad con etiquetas HTML5 */
+header, nav, main, footer, section, article, aside {
+  display: block;
+}
+
+/* Q3: estilos generales del cuerpo */
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #222222;
+  background-image: url("../assets/images/dark-wood1.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Q4: contenedor principal */
+.container {
+  width: 950px;
+  max-width: 95%;
+  margin: 10px auto;
+  background-color: rgba(255,255,255,0.95);
+  padding: 12px;
+  border-radius: 6px;
+}
+
+/* Q5: contenido */
+.content {
+  line-height: 1.4em;
+  padding: 10px;
+}
+
+/* Q6: header, nav y footer colores */
+header, nav, footer {
+  background-color: #0f3b3f;
+  color: white;
+}
+
+/* Q7: lista del menú */
+nav > ul {
+  list-style: none;
+  margin: 0;
+  padding: 5px;
+}
+
+/* Q8: menú horizontal */
+nav ul li {
+  display: inline-block;
+  margin-right: 40px;
+}
+
+/* Q9: enlaces del menú */
+nav ul li a {
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #fff;
+  padding: 6px 8px;
+}
+nav ul li a:hover {
+  color: #ffd166;
+}
+
+/* Q10: enlaces generales */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+/* Q11: títulos */
+h1, h2, h3 {
+  margin: 10px 0;
+  text-transform: uppercase;
+}
+
+/* Q12: centrar imagen */
+.img-centre {
+  display: block;
+  margin: 5px auto;
+  padding: 2px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Q13: centrar videos */
+audio, video {
+  display: block;
+  margin: 10px auto;
+}
+
+/* Q14: tablas */
+table {
+  width: 800px;
+  max-width: 100%;
+  margin: 10px auto;
+  border-collapse: collapse;
+}
+
+/* Q15: td & th */
+td, th {
+  border: 1px solid #999999;
+  padding: 2px 5px;
+  vertical-align: top;
+}
+
+/* Q16: th uppercase and tfoot td */
+th, tfoot td {
+  text-transform: uppercase;
+  background: #e9ecef;
+  color: #111111;
+}
+
+/* Q17: dt bold */
+dt {
+  font-weight: bold;
+}
+
+/* Q18: footer */
+footer {
+  font-size: 80%;
+  text-align: center;
+  padding: 5px 0;
+}
+
+/* Q19: iframe */
+iframe {
+  display: block;
+  margin: 10px auto;
+}
+
+/* Q20: fieldset */
+fieldset {
+  width: 500px;
+  max-width: 95%;
+  margin: 20px auto;
+  border: 1px solid #666666;
+  background: rgba(250,250,250,0.9);
+  padding: 10px;
+}
+
+/* Q21: legend */
+legend {
+  font-style: italic;
+  background: #f0f0f0;
+  color: #333333;
+  margin: 0 10px;
+  padding: 0 5px;
+  border-radius: 8px;
+}
+
+/* Q22: submit */
+input[type="submit"] {
+  border: 1px solid #444444;
+  padding: 5px;
+  background: #2b8a3e;
+  color: #ffffff;
+}
+
+/* Q23: submit hover */
+input[type="submit"]:hover {
+  background: #1f6f30;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Responsive small devices */
+@media (max-width: 600px) {
+  nav ul li { display: block; margin: 6px 0; }
+  .container { padding: 8px; }
+}

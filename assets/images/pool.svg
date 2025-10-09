@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400">
+  <rect width="100%" height="100%" fill="#cfeffd"/>
+  <ellipse cx="400" cy="250" rx="300" ry="100" fill="#5db7e6"/>
+  <text x="50%" y="20" text-anchor="middle" font-family="Arial" font-size="24" fill="#045275">Piscina del Spa</text>
+</svg>
